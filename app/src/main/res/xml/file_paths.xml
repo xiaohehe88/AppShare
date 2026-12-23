@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Android 9 及以下：存进公共下载目录后用它生成可打开的 uri -->
+    <external-path
+        name="download_save"
+        path="Download/存文件/" />
+    <cache-path
+        name="share"
+        path="share/" />
+</paths>
