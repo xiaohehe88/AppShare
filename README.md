@@ -1,4 +1,4 @@
-# 应用分享 / 存文件
+# 分享 / 存文件
 
 一个 Android 小工具，把两件事塞进同一个 App、同一个包名（`com.he.appshare`）：
 
@@ -76,6 +76,7 @@ app/src/main/java/com/he/appshare/
 | 1.16.0 | 退到后台 90 秒自动结束自身进程（`Life` + `KillReceiver`，非精确闹钟，无需特殊权限） |
 | 1.17.0 | 行内分享按钮：加白底圆片、图标描边加粗、色值加深（夜间换亮蓝） |
 | 1.18.0 | 夜间分享按钮蓝色加深到 #4A8CFF、圆底提到 30% 白，解决夜里偏淡 |
+| 1.20.0 | 应用名（桌面图标标签）改为「分享」，分享面板入口仍叫「存文件」 |
 | 1.19.0 | 包名改为 `com.he.appshare`（包路径 / namespace / applicationId / FileProvider authority / 空闲闹钟 action 全部同步） |
 
 ## 说明
