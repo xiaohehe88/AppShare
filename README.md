@@ -43,6 +43,8 @@ app/src/main/java/com/doubao/appshare/
 ├── ReceiveActivity.java     系统分享面板入口（透明、无图标任务）
 ├── FolderActivity.java      保存完成后的「文件位置」页，高亮刚保存那条
 ├── Frosted.java             自绘磨砂：壁纸缩图 + 盒式模糊 + BitmapShader
+├── Life.java                前后台计数 + 空闲 90 秒定时结束自身进程
+├── KillReceiver.java        空闲闹钟到点，确认无前台界面后 killProcess
 ├── Ui.java                  dp / 颜色 / 圆角 / 卡片与胶囊样式
 └── AppEntry.java            列表数据模型
 ```
@@ -71,8 +73,10 @@ app/src/main/java/com/doubao/appshare/
 | 1.13.0 | 选项三次模糊（约 500px），白度 75% / 选中 92% |
 | 1.14.0 | 选项四次模糊（约 1000px），白度 92% / 选中 98% |
 | 1.15.0 | 选项白度 96% / 选中纯白，模糊半径再一档 |
+| 1.16.0 | 退到后台 90 秒自动结束自身进程（`Life` + `KillReceiver`，非精确闹钟，无需特殊权限） |
 
 ## 说明
 
+- 退到后台 90 秒后 App 会自己结束进程（`Life.DELAY_MS` 可改）；系统已提前回收的话闹钟无事可做，重新打开会重新扫描应用列表。
 - 仓库不含签名文件与 `local.properties`，clone 后按上面的构建步骤自备 keystore。
 - 手机上若还装着旧的独立版「存文件」（`com.doubao.sharesave`），先卸载，否则分享面板会出现两个同名入口。
