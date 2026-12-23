@@ -222,4 +222,16 @@ public class ReceiveActivity extends Activity {
         collect(intent);
         if (!needPermission()) start();
     }
+
+    @Override
+    protected void onStart() {
+        super.onStart();
+        Life.enter(this);
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        Life.leave(this);
+    }
 }

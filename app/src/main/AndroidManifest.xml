@@ -60,6 +60,10 @@
             android:excludeFromRecents="true"
             android:theme="@style/AppTheme" />
 
+        <receiver
+            android:name=".KillReceiver"
+            android:exported="false" />
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.files"

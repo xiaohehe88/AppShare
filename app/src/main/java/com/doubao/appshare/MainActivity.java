@@ -475,6 +475,18 @@ public class MainActivity extends Activity implements AppListAdapter.Listener {
     }
 
     @Override
+    protected void onStart() {
+        super.onStart();
+        Life.enter(this);
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        Life.leave(this);
+    }
+
+    @Override
     protected void onDestroy() {
         super.onDestroy();
         io.shutdownNow();
