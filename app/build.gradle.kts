@@ -11,15 +11,15 @@ val keystoreProps = Properties().apply {
 }
 
 android {
-    namespace = "com.doubao.appshare"
+    namespace = "com.he.appshare"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.doubao.appshare"
+        applicationId = "com.he.appshare"
         minSdk = 24
         targetSdk = 34
-        versionCode = 19
-        versionName = "1.18.0"
+        versionCode = 20
+        versionName = "1.19.0"
     }
 
     signingConfigs {

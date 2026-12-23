@@ -1,4 +1,4 @@
-package com.doubao.appshare;
+package com.he.appshare;
 
 import android.content.pm.ApplicationInfo;
 import android.graphics.drawable.Drawable;

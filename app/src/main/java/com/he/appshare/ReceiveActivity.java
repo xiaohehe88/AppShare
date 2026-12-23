@@ -1,4 +1,4 @@
-package com.doubao.appshare;
+package com.he.appshare;
 
 import android.Manifest;
 import android.app.Activity;

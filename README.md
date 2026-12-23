@@ -1,6 +1,6 @@
 # 应用分享 / 存文件
 
-一个 Android 小工具，把两件事塞进同一个 App、同一个包名（`com.doubao.appshare`）：
+一个 Android 小工具，把两件事塞进同一个 App、同一个包名（`com.he.appshare`）：
 
 1. **应用分享**：从桌面图标进入，列出手机已安装应用（含系统应用），可搜索、按名称/大小/安装时间排序、长按多选，把 APK 分享出去或保存成安装包；拆分应用自动打成 `.apks`。
 2. **存文件**：在系统分享面板里出现（接收任意 `*/*` 内容），一键把文件落到 `Download/存文件`，存完发通知。
@@ -34,7 +34,7 @@ EOF
 ## 目录
 
 ```
-app/src/main/java/com/doubao/appshare/
+app/src/main/java/com/he/appshare/
 ├── MainActivity.java        列表 / 搜索 / 三段筛选 / 多选 / 详情 / 分享
 ├── AppListAdapter.java      列表适配器，scope 过滤（全部 / 安装应用 / 系统应用）
 ├── AppRepository.java       扫描已安装包，系统包路径回退
@@ -76,9 +76,11 @@ app/src/main/java/com/doubao/appshare/
 | 1.16.0 | 退到后台 90 秒自动结束自身进程（`Life` + `KillReceiver`，非精确闹钟，无需特殊权限） |
 | 1.17.0 | 行内分享按钮：加白底圆片、图标描边加粗、色值加深（夜间换亮蓝） |
 | 1.18.0 | 夜间分享按钮蓝色加深到 #4A8CFF、圆底提到 30% 白，解决夜里偏淡 |
+| 1.19.0 | 包名改为 `com.he.appshare`（包路径 / namespace / applicationId / FileProvider authority / 空闲闹钟 action 全部同步） |
 
 ## 说明
 
 - 退到后台 90 秒后 App 会自己结束进程（`Life.DELAY_MS` 可改）；系统已提前回收的话闹钟无事可做，重新打开会重新扫描应用列表。
+- 1.19.0 起包名是 `com.he.appshare`，与旧的 `com.doubao.appshare` 是两个独立 App：装上新版后旧版不会自动消失，请手动卸载旧的，否则会有两个图标、分享面板两个「存文件」。
 - 仓库不含签名文件与 `local.properties`，clone 后按上面的构建步骤自备 keystore。
 - 手机上若还装着旧的独立版「存文件」（`com.doubao.sharesave`），先卸载，否则分享面板会出现两个同名入口。

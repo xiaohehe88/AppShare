@@ -1,4 +1,4 @@
-package com.doubao.appshare;
+package com.he.appshare;
 
 import android.app.AlarmManager;
 import android.app.PendingIntent;
@@ -20,7 +20,7 @@ final class Life {
     static final long DELAY_MS = 90_000L;
 
     private static final int REQ = 1001;
-    private static final String ACTION = "com.doubao.appshare.KILL_IDLE";
+    private static final String ACTION = "com.he.appshare.KILL_IDLE";
 
     private static int foreground;
 
