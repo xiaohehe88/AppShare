@@ -16,4 +16,6 @@
     <color name="on_accent">#FFFFFFFF</color>
     <color name="divider">#FFE3E6EC</color>
     <color name="icon_bg">#FFEDEFF3</color>
+    <color name="share_tint">#FF1440B8</color>
+    <color name="share_bg">#8CFFFFFF</color>
 </resources>

@@ -18,8 +18,8 @@ android {
         applicationId = "com.doubao.appshare"
         minSdk = 24
         targetSdk = 34
-        versionCode = 17
-        versionName = "1.16.0"
+        versionCode = 18
+        versionName = "1.17.0"
     }
 
     signingConfigs {
